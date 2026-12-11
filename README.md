@@ -180,3 +180,15 @@ For business process assessments, customized integrations or automation projects
 ## License
 
 A software license must be selected and added to this repository before reuse or redistribution is offered. Public visibility alone does not grant those permissions. Third-party components and documents remain subject to their respective terms.
+
+## License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+Users are responsible for their own API costs, hosting,
+technical documentation, and deployment configuration.
+
+Diagnostic Copilot is provided as a decision-support tool
+and does not replace qualified professional judgment.
