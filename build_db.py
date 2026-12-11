@@ -1,4 +1,6 @@
 import os
+from pathlib import Path
+
 from dotenv import load_dotenv
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
@@ -8,11 +10,16 @@ from langchain_openai import OpenAIEmbeddings
 # Load your secure API key
 load_dotenv()
 api_key = os.getenv("OPENAI_API_KEY")
+if not api_key:
+    raise RuntimeError("OPENAI_API_KEY is required")
 
 print("Loading the induction manual...")
+manual_path = Path("data/manual.pdf")
+if not manual_path.is_file():
+    raise FileNotFoundError(f"Manual not found: {manual_path}")
 
 # 1. Load the PDF document from your data folder
-loader = PyPDFLoader("data/manual.pdf")
+loader = PyPDFLoader(str(manual_path))
 documents = loader.load()
 
 # 2. Split the document into small, readable chunks

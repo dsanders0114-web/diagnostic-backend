@@ -1,5 +1,9 @@
 # Security
 .env
+*.log
+*.wav
+*.mp3
+*.m4a
 
 # Python Environments
 env/
