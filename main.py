@@ -96,6 +96,17 @@ async def process_diagnostic(request: ChatRequest):
         # Search ChromaDB Memory using the final text query
         search_query = user_text if user_text else "Visual diagnostic request"
         docs = vector_db.similarity_search(search_query, k=3)
+        if not docs:
+    return {
+        "reply": (
+            "Insufficient technical documentation is available "
+            "to provide a grounded diagnostic assessment. "
+            "Please supply relevant equipment documentation "
+            "and consult qualified personnel."
+        ),
+        "sources": [],
+        "transcription": user_text if request.audio else None
+    }
         db_context = "\n\n".join([doc.page_content for doc in docs])
         
         # Construct the Core Logic Prompt
