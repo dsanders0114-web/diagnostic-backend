@@ -1,18 +1,29 @@
-# Security
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Private knowledge base
+data/
+chroma_db/
+
+# Temporary files
 *.log
 *.wav
 *.mp3
 *.m4a
 
-# Python Environments
-env/
-__pycache__/
-*.pyc
+# Development
+.vscode/
+.idea/
 
-# Node and Next.js
-node_modules/
-.next/
-
-# Database (Optional: remove this if you want to upload your existing manuals, but usually we build the DB on the server)
-# chroma_db/
+# Operating system
+.DS_Store
+Thumbs.db
