@@ -149,8 +149,7 @@ Be professional, technically accurate, concise, and
 transparent about uncertainty.
 """
 
-messages = [
-    {"role": "system", "content": system_prompt},
+
     {
         "role": "user",
         "content": (
