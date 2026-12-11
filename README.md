@@ -172,8 +172,8 @@ Diagnostic Copilot is one example of my approach: understand the process, identi
 
 For business process assessments, customized integrations or automation projects, connect with me through LinkedIn or Upwork:
 
-- LinkedIn: ADD_YOUR_LINKEDIN_PROFILE_URL
-- Upwork: ADD_YOUR_UPWORK_PROFILE_URL
+- LinkedIn: https://www.linkedin.com/company/117154204/admin/dashboard/
+- Upwork: (https://www.upwork.com/freelancers/~015bb64c29a440b671?viewMode=1)
 
 **Better processes. Smarter automation. Humans in control.**
 
